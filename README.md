@@ -1,2 +1,2 @@
 # python-learning
-My Python learning journey from beginner to software engineer.
+A collection of Python programs, projects, and exercises created while learning software development.
